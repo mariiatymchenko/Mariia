@@ -1,0 +1,56 @@
+TABLE 1
+  Year  Believing (%)  Belonging (%)  Practice (%)    N
+ 1990          75.91          88.87         10.96  588
+ 2000          82.55          88.08         14.07 1038
+ 2009          69.03          76.16         10.16 1134
+ 2017          56.71          73.32         11.17 1199
+
+TABLE 2
+ Dimension  2017 Observed (%)  OLS slope (pp/year)  2036 Slower-Change (%)  2036 Central (%)  2036 Faster-Change (%)
+Believing              56.71               -0.765                   49.44             42.18                   34.91
+Belonging              73.32               -0.647                   67.18             61.03                   54.89
+ Practice              11.17               -0.034                   10.85             10.53                   10.21
+
+TABLE 3
+ Dimension  Observed 2017 (%)  Model predicted 2017 (%)  Model abs. error (pp)  Naive (2009 value) (%)  Naive abs. error (pp)
+Believing              56.71                     69.88                  13.17                   69.03                  12.32
+Belonging              73.32                     72.96                   0.36                   76.16                   2.84
+ Practice              11.17                     11.11                   0.06                   10.16                   1.01
+
+COHORT N (respondents per cell)
+ year        1990   2000   2009   2017
+cohort                               
+1900-1945  178.0  254.0  167.0  196.0
+1946-1960  295.0  304.0  364.0  401.0
+1961-1975  115.0  299.0  336.0  241.0
+1976-1990    NaN  160.0  250.0  201.0
+1991-2005    NaN    NaN   17.0  125.0
+
+COHORT BELIEVING (cells with N<30 masked)
+ year       1990  2000  2009  2017
+cohort                           
+1900-1945  86.6  93.3  73.3  78.0
+1946-1960  76.2  79.2  76.2  68.3
+1961-1975  56.5  78.5  74.2  60.3
+1976-1990   NaN  68.4  49.1  36.4
+1991-2005   NaN   NaN   NaN  39.6
+
+COHORT BELONGING (cells with N<30 masked)
+ year       1990  2000  2009  2017
+cohort                           
+1900-1945  88.1  88.5  79.1  88.1
+1946-1960  90.1  85.8  76.5  80.0
+1961-1975  86.8  89.7  78.0  66.8
+1976-1990   NaN  88.8  69.2  58.6
+1991-2005   NaN   NaN   NaN  79.0
+
+COHORT PRACTICE (cells with N<30 masked)
+ year       1990  2000  2009  2017
+cohort                           
+1900-1945  18.1  23.3  14.1  23.3
+1946-1960   6.5  12.9  11.6   9.6
+1961-1975  11.4   6.6   7.3  10.9
+1976-1990   NaN   7.5   6.5   6.9
+1991-2005   NaN   NaN   NaN   5.0
+
+Analysis complete. Tables saved in results/, figures saved in figures/.
